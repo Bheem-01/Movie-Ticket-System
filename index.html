@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Movie Ticket System</title>
+</head>
+<body>
+
+    <main class="panel-layout">
+    <div class="left-pannel">
+     <div class="Billing">
+        <h3>Cinema Billing</h3>
+        <h1>Movie Ticket <br>System</h1>
+        <p>Calculate ticket price using ticket type,<br>
+            age discount, student discount,<br> weekend charge and
+            popcorn add-on.
+        </p>
+     </div>
+    
+     <div class="ticket-types">
+     <p>2D <span> RS.350</span> </p>
+     <p>3D <span> RS.500</span> </p>
+     <p>IMAX <span> RS.700</span> </p>
+     </div>
+    </div>
+
+    <div class="Middle-pannel">
+        <form class="Form">
+            <label for="name">Customer Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+            <br>
+            <br>
+
+            <label for="ticket-type">Ticket Type</label>
+            <select id="ticket-type">
+                <option value="2D">2D</option>                
+                <option value="3D">3D</option>                
+                <option value="imax">IMAX</option>                
+            </select>
+            <br><br>
+
+            <label for="student">Student</label>
+            <select id="student">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+            <br><br>
+
+            <label for="age">Age</label>
+            <input type="number" id="age" placeholder="Enter age">
+            <br><br>
+
+            <label for="day">Day</label>
+            <select id="day">
+                <option value="monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+                <option value="Saturday">Saturday</option>
+                <option value="sunday">Sunday</option>
+            </select>
+            <br><br>
+
+            <label for="popcorn">Select Popcorn Add-on</label>
+            <select id="popcorn">
+                <option value ="small"> Small</option>
+                <option value ="medium"> Medium</option>
+                <option value ="large"> Large</option>
+                <option value ="no"> No Poporn</option>
+            </select>
+
+            <button id="but" type="submit">Calculate Price</button>
+            
+        </form>
+    </div>
+
+    <div class="right-pannel">
+        
+        <h2>Ticket Summary</h2>
+        <p>Customer details and final price will appear here.</p>
+        <div class="summary-panel">
+
+
+    <p>Name: <span id="summaryName">-</span></p>
+
+    <p>Ticket: <span id="summaryTicket">-</span></p>
+
+    <p>Base Price: <span id="summaryBase">Rs.0</span></p>
+
+    <p>Age Discount: <span id="summaryAge">Rs.0</span></p>
+
+    <p>Student Discount: <span id="summaryStudent">Rs.0</span></p>
+
+    <p>Weekend Charge: <span id="summaryWeekend">Rs.0</span></p>
+
+    <p>Popcorn Charge: <span id="summaryPopcorn">Rs.0</span></p>
+
+    <h3>Total Price: <span id="summaryTotal">Rs.0</span></h3>
+
+</div>
+    </div>
+    </main>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
+<!-- A div is a block element by default. Block elements take the full row width, so the next div starts on the next line. That is why your middle panel appeared below the left panel.
+I added one parent container around all panels: -->
